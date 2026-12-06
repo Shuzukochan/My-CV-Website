@@ -56,7 +56,6 @@ Open `index.html` in any browser — that's it.
 My-CV-Website/
 ├── index.html   # Résumé content
 ├── index.css    # Layout, print (A4) and mobile styles
-├── CNAME        # Custom domain for GitHub Pages
 └── docs/
     └── preview.png
 ```
