@@ -64,4 +64,4 @@ My-CV-Website/
 
 ## License
 
-[MIT](LICENSE) © 2024 Shuzukochan
+Released under the [MIT License](LICENSE) · © 2024 Shuzukochan
