@@ -56,6 +56,11 @@ Open `index.html` in any browser — that's it.
 My-CV-Website/
 ├── index.html   # Résumé content
 ├── index.css    # Layout, print (A4) and mobile styles
+├── LICENSE
 └── docs/
     └── preview.png
 ```
+
+## License
+
+[MIT](LICENSE) © 2024 Shuzukochan
