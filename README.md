@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://shuzukochan.github.io/My-CV-Website/"><img src="docs/preview.png" width="70%" alt="CV preview"></a>
+  <a href="https://shuzukochan.github.io/My-CV-Website/"><img src="docs/preview-2026.png" width="70%" alt="CV preview"></a>
 </p>
 
 ## About
@@ -20,11 +20,12 @@
 A clean, printable résumé page in a classic document style. It covers:
 
 - **Contact** — location, email, GitHub and LinkedIn
-- **Summary** — background in embedded systems and IoT
-- **Education** — Mechatronics Engineering Technology, HCMC University of Technology and Education
-- **Skills** — C/C++, Python, C#, embedded Linux, SPI / I2C / UART / CAN, Arduino, STM32, Raspberry Pi
-- **Awards** — Mechanical skills competition, Siemens PLC automation competition
-- **Projects** — fingerprint door lock, MPU6050 rotation-angle system on embedded Linux
+- **Summary** — mechatronics engineer with embedded, IoT and PCB experience
+- **Experience** — mechanical & electrical maintenance engineer
+- **Education** — B.Eng. Mechatronics Engineering Technology, HCMC University of Technology and Education (2021–2025)
+- **Skills** — embedded C/C++, ESP32, STM32, Linux drivers, KiCad PCB design, LoRaWAN, Home Assistant, Firebase, Android
+- **Awards** — Siemens PLC automation competition, mechanical skills competition
+- **Projects** — smart building system (LoRaWAN), Shuzuko Home app, photobooth controller boards, ID card OCR, DS1307 Linux driver
 - **References**
 
 ## Features
@@ -58,7 +59,7 @@ My-CV-Website/
 ├── index.css    # Layout, print (A4) and mobile styles
 ├── LICENSE
 └── docs/
-    └── preview.png
+    └── preview-2026.png
 ```
 
 ## License
